@@ -97,23 +97,7 @@ models/emotion_model.keras
 Open a terminal and run:
 
 ```bash
-python prediction_server.py
-```
-
-Keep this terminal running.
-
-### 2. Start the Streamlit interface
-
-Open a second terminal, activate the same virtual environment, and run:
-
-```bash
-streamlit run app/streamlit_app.py
-```
-
-Open the local URL displayed by Streamlit, usually:
-
-```text
-http://localhost:8501
+python run.py
 ```
 
 ## Train the Model
